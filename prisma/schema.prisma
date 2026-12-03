@@ -1,0 +1,132 @@
+// Subscriptly — Recurring Revenue Intelligence & Explainable Churn Prediction
+// Data model mirrors the product spec: multi-tenant SaaS billing, usage telemetry,
+// invoicing (dunning), ML predictions with SHAP attributions, monthly metrics and
+// an audit log fed by the live simulator.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Organization {
+  id        String     @id @default(cuid())
+  name      String
+  industry  String
+  createdAt DateTime   @default(now())
+  plans     Plan[]
+  customers Customer[]
+}
+
+model Plan {
+  id            String         @id @default(cuid())
+  orgId         String         @default("org_subscriptly")
+  name          String
+  monthlyPrice  Float
+  annualPrice   Float
+  organization  Organization   @relation(fields: [orgId], references: [id])
+  customers     Customer[]
+  subscriptions Subscription[]
+}
+
+model Customer {
+  id            String       @id @default(cuid())
+  orgId         String       @default("org_subscriptly")
+  name          String
+  email         String       @unique
+  company       String
+  planId        String
+  signupDate    DateTime
+  lastActiveAt  DateTime
+  createdAt     DateTime     @default(now())
+  organization  Organization @relation(fields: [orgId], references: [id])
+  plan          Plan         @relation(fields: [planId], references: [id])
+  subscription  Subscription?
+  usageLogs     UsageLog[]
+  predictions   ChurnPrediction[]
+  events        AccountEvent[]
+}
+
+model Subscription {
+  id               String    @id @default(cuid())
+  customerId       String    @unique
+  planId           String
+  status           String    // active | past_due | canceled
+  billingCycle     String    // monthly | annual
+  mrr              Float     // normalized monthly recurring revenue
+  startedAt        DateTime
+  currentPeriodEnd DateTime
+  canceledAt       DateTime?
+  cancelReason     String?
+  customer         Customer  @relation(fields: [customerId], references: [id])
+  plan             Plan      @relation(fields: [planId], references: [id])
+  invoices         Invoice[]
+}
+
+model UsageLog {
+  id                  String   @id @default(cuid())
+  customerId          String
+  periodStart         DateTime // first day of the activity month
+  loginCount30d       Int
+  featuresUsed        Int
+  supportTicketsCount Int
+  lastActiveAt        DateTime
+  customer            Customer @relation(fields: [customerId], references: [id])
+
+  @@index([customerId, periodStart])
+}
+
+model Invoice {
+  id             String       @id @default(cuid())
+  subscriptionId String
+  amount         Float
+  status         String       // paid | failed
+  attemptCount   Int          @default(1)
+  billedAt       DateTime
+  subscription   Subscription @relation(fields: [subscriptionId], references: [id])
+
+  @@index([subscriptionId, billedAt])
+}
+
+model ChurnPrediction {
+  id          String   @id @default(cuid())
+  customerId  String
+  riskScore   Float
+  riskLevel   String   // high | medium | low
+  topReasons  String   // JSON array of human-readable drivers
+  shapValues  String   // JSON object of feature attributions (log-odds)
+  predictedAt DateTime
+  customer    Customer @relation(fields: [customerId], references: [id])
+
+  @@index([customerId, predictedAt])
+}
+
+model MonthlyMetric {
+  id                String  @id @default(cuid())
+  month             String  @unique // "2026-01"
+  mrr               Float
+  retainedMrr       Float   // MRR from accounts still active today
+  activeSubscribers Int
+  churnRate         Float   // gross monthly churn, %
+  newSubscribers    Int
+  revenueAtRisk     Float
+}
+
+model AccountEvent {
+  id          String    @id @default(cuid())
+  customerId  String?
+  type        String    // retention_offer | payment_failed | billing_cycle | signup
+  description String
+  createdAt   DateTime  @default(now())
+  customer    Customer? @relation(fields: [customerId], references: [id])
+}
+
+model SimState {
+  id           String   @id @default("default")
+  currentMonth String   // "2026-12"
+  lastAction   String?
+  updatedAt    DateTime @updatedAt
+}

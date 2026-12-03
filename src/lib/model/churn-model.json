@@ -1,0 +1,101 @@
+{
+  "version": "1.0.0",
+  "trainedAt": "2026-12-03T18:40:09+00:00",
+  "trainingWindow": {
+    "from": "2025-12",
+    "to": "2026-11"
+  },
+  "features": [
+    "tenureMonths",
+    "logins30d",
+    "usageTrend",
+    "daysSinceLastLogin",
+    "failedPaymentRate",
+    "consecutiveFailed",
+    "supportTickets90d",
+    "isAnnual"
+  ],
+  "means": [
+    2.8820075337912696,
+    21.262131619765125,
+    -0.027923298330095665,
+    11.397075116330601,
+    0.05026220548046385,
+    0.06304010635940616,
+    0.8931974296476844,
+    0.3284954575670286
+  ],
+  "stds": [
+    2.6337759512762102,
+    11.609581553410758,
+    0.10641636128845984,
+    5.761998750563253,
+    0.1737450798477287,
+    0.3005147698684637,
+    1.6904550251727077,
+    0.4696660429761312
+  ],
+  "coefficients": [
+    -0.45075067170960326,
+    -1.138125687333552,
+    0.011173441677603087,
+    0.24741493769475978,
+    0.22723826848653336,
+    0.2030773745081599,
+    0.11074079453812538,
+    -0.16573093704148806
+  ],
+  "intercept": -1.1521354003094284,
+  "calibration": {
+    "a": 1.0155147303735566,
+    "b": 0.1985161209007722,
+    "p10": 0.04331654223009761,
+    "p90": 0.6973067102151409
+  },
+  "metrics": {
+    "samples": 9026,
+    "positives": 194,
+    "positiveRate": 0.0215,
+    "logisticAuc": 0.8601,
+    "logisticAccuracy": 0.7876,
+    "xgboostAuc": 0.8284
+  },
+  "importance": [
+    {
+      "feature": "logins30d",
+      "weight": -13.2132
+    },
+    {
+      "feature": "daysSinceLastLogin",
+      "weight": 1.4256
+    },
+    {
+      "feature": "tenureMonths",
+      "weight": -1.1872
+    },
+    {
+      "feature": "supportTickets90d",
+      "weight": 0.1872
+    },
+    {
+      "feature": "isAnnual",
+      "weight": -0.0778
+    },
+    {
+      "feature": "consecutiveFailed",
+      "weight": 0.061
+    },
+    {
+      "feature": "failedPaymentRate",
+      "weight": 0.0395
+    },
+    {
+      "feature": "usageTrend",
+      "weight": 0.0012
+    }
+  ],
+  "thresholds": {
+    "high": 0.7,
+    "medium": 0.35
+  }
+}

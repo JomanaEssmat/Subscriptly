@@ -1,0 +1,602 @@
+[
+  {
+    "customerId": "cust_00278",
+    "period": "2026-03",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 25.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 5.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.2367786553611801
+  },
+  {
+    "customerId": "cust_01555",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 1.0,
+      "logins30d": 31.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 11.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.15710686790871162
+  },
+  {
+    "customerId": "cust_00410",
+    "period": "2026-04",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 26.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 3.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.1524476227373809
+  },
+  {
+    "customerId": "cust_00214",
+    "period": "2026-02",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 25.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 8.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.2612259243188626
+  },
+  {
+    "customerId": "cust_00752",
+    "period": "2026-06",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 23.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 12.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.2641670761589817
+  },
+  {
+    "customerId": "cust_00827",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 4.0,
+      "logins30d": 27.0,
+      "usageTrend": -0.06896551724137931,
+      "daysSinceLastLogin": 8.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.09115580981934347
+  },
+  {
+    "customerId": "cust_00117",
+    "period": "2026-02",
+    "features": {
+      "tenureMonths": 1.0,
+      "logins30d": 13.0,
+      "usageTrend": -0.1875,
+      "daysSinceLastLogin": 7.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 1.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.4075339764643004
+  },
+  {
+    "customerId": "cust_00582",
+    "period": "2026-07",
+    "features": {
+      "tenureMonths": 2.0,
+      "logins30d": 30.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 10.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.14212364986974946
+  },
+  {
+    "customerId": "cust_00506",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 6.0,
+      "logins30d": 21.0,
+      "usageTrend": -0.08695652173913043,
+      "daysSinceLastLogin": 6.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.14422197007741094
+  },
+  {
+    "customerId": "cust_01141",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 3.0,
+      "logins30d": 26.0,
+      "usageTrend": 0.13043478260869565,
+      "daysSinceLastLogin": 12.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 1.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.19691333972709707
+  },
+  {
+    "customerId": "cust_00283",
+    "period": "2026-03",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 30.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 9.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.1356245271395713
+  },
+  {
+    "customerId": "cust_01355",
+    "period": "2026-10",
+    "features": {
+      "tenureMonths": 1.0,
+      "logins30d": 25.0,
+      "usageTrend": 0.19047619047619047,
+      "daysSinceLastLogin": 12.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.26528591720577216
+  },
+  {
+    "customerId": "cust_00661",
+    "period": "2026-07",
+    "features": {
+      "tenureMonths": 1.0,
+      "logins30d": 8.0,
+      "usageTrend": -0.2,
+      "daysSinceLastLogin": 13.0,
+      "failedPaymentRate": 0.5,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.7924581744358193
+  },
+  {
+    "customerId": "cust_00081",
+    "period": "2026-02",
+    "features": {
+      "tenureMonths": 1.0,
+      "logins30d": 9.0,
+      "usageTrend": -0.18181818181818182,
+      "daysSinceLastLogin": 17.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 2.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.7079765027390141
+  },
+  {
+    "customerId": "cust_00808",
+    "period": "2026-06",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 26.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 4.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 1.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.22321016767320906
+  },
+  {
+    "customerId": "cust_00635",
+    "period": "2026-09",
+    "features": {
+      "tenureMonths": 4.0,
+      "logins30d": 6.0,
+      "usageTrend": -0.14285714285714285,
+      "daysSinceLastLogin": 21.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.6700409665348418
+  },
+  {
+    "customerId": "cust_00621",
+    "period": "2026-07",
+    "features": {
+      "tenureMonths": 2.0,
+      "logins30d": 16.0,
+      "usageTrend": 0.06666666666666667,
+      "daysSinceLastLogin": 11.0,
+      "failedPaymentRate": 0.3333333333333333,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.5223440622355396
+  },
+  {
+    "customerId": "cust_00619",
+    "period": "2026-05",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 33.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 3.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.11364207657371447
+  },
+  {
+    "customerId": "cust_01135",
+    "period": "2026-09",
+    "features": {
+      "tenureMonths": 1.0,
+      "logins30d": 6.0,
+      "usageTrend": -0.3333333333333333,
+      "daysSinceLastLogin": 26.0,
+      "failedPaymentRate": 1.0,
+      "consecutiveFailed": 1.0,
+      "supportTickets90d": 2.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.9614546127944785
+  },
+  {
+    "customerId": "cust_00566",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 6.0,
+      "logins30d": 46.0,
+      "usageTrend": 0.09523809523809523,
+      "daysSinceLastLogin": 11.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.01224392976791014
+  },
+  {
+    "customerId": "cust_01315",
+    "period": "2026-09",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 13.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 12.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.49278084322874616
+  },
+  {
+    "customerId": "cust_00104",
+    "period": "2026-05",
+    "features": {
+      "tenureMonths": 4.0,
+      "logins30d": 7.0,
+      "usageTrend": -0.125,
+      "daysSinceLastLogin": 21.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 2.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.5951814416815805
+  },
+  {
+    "customerId": "cust_00045",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 11.0,
+      "logins30d": 2.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 18.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 2.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.4768845837345038
+  },
+  {
+    "customerId": "cust_00581",
+    "period": "2026-05",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 8.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 13.0,
+      "failedPaymentRate": 1.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 4.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.9216601634651994
+  },
+  {
+    "customerId": "cust_00196",
+    "period": "2026-06",
+    "features": {
+      "tenureMonths": 4.0,
+      "logins30d": 31.0,
+      "usageTrend": 0.03333333333333333,
+      "daysSinceLastLogin": 3.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.07265559139880906
+  },
+  {
+    "customerId": "cust_01201",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 3.0,
+      "logins30d": 12.0,
+      "usageTrend": -0.2,
+      "daysSinceLastLogin": 11.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 4.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.4379356303496586
+  },
+  {
+    "customerId": "cust_01370",
+    "period": "2026-09",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 19.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 15.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.4657925185051026
+  },
+  {
+    "customerId": "cust_01114",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 3.0,
+      "logins30d": 16.0,
+      "usageTrend": 0.06666666666666667,
+      "daysSinceLastLogin": 10.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.36107717922352633
+  },
+  {
+    "customerId": "cust_00145",
+    "period": "2026-07",
+    "features": {
+      "tenureMonths": 6.0,
+      "logins30d": 17.0,
+      "usageTrend": 0.13333333333333333,
+      "daysSinceLastLogin": 15.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 1.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.28905493324416803
+  },
+  {
+    "customerId": "cust_00226",
+    "period": "2026-04",
+    "features": {
+      "tenureMonths": 2.0,
+      "logins30d": 27.0,
+      "usageTrend": -0.03571428571428571,
+      "daysSinceLastLogin": 13.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.15053176587107667
+  },
+  {
+    "customerId": "cust_00325",
+    "period": "2026-07",
+    "features": {
+      "tenureMonths": 4.0,
+      "logins30d": 14.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 5.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.24437150698555118
+  },
+  {
+    "customerId": "cust_00058",
+    "period": "2026-05",
+    "features": {
+      "tenureMonths": 5.0,
+      "logins30d": 25.0,
+      "usageTrend": -0.07407407407407407,
+      "daysSinceLastLogin": 10.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 2.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.15495821195838053
+  },
+  {
+    "customerId": "cust_00055",
+    "period": "2026-08",
+    "features": {
+      "tenureMonths": 8.0,
+      "logins30d": 48.0,
+      "usageTrend": -0.04,
+      "daysSinceLastLogin": 5.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 1.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.005785288350186321
+  },
+  {
+    "customerId": "cust_00330",
+    "period": "2026-03",
+    "features": {
+      "tenureMonths": 0.0,
+      "logins30d": 20.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 3.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.24634421336835932
+  },
+  {
+    "customerId": "cust_00746",
+    "period": "2026-09",
+    "features": {
+      "tenureMonths": 3.0,
+      "logins30d": 9.0,
+      "usageTrend": -0.1,
+      "daysSinceLastLogin": 17.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.6019636592982113
+  },
+  {
+    "customerId": "cust_00549",
+    "period": "2026-06",
+    "features": {
+      "tenureMonths": 1.0,
+      "logins30d": 37.0,
+      "usageTrend": -0.02631578947368421,
+      "daysSinceLastLogin": 14.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.07532891020276555
+  },
+  {
+    "customerId": "cust_01550",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 1.0,
+      "logins30d": 34.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 4.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 1.0
+    },
+    "score": 0.06647399253970798
+  },
+  {
+    "customerId": "cust_00874",
+    "period": "2026-10",
+    "features": {
+      "tenureMonths": 3.0,
+      "logins30d": 34.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 9.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.08215789213295022
+  },
+  {
+    "customerId": "cust_00161",
+    "period": "2026-08",
+    "features": {
+      "tenureMonths": 6.0,
+      "logins30d": 22.0,
+      "usageTrend": 0.0,
+      "daysSinceLastLogin": 9.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.14929717784904298
+  },
+  {
+    "customerId": "cust_00423",
+    "period": "2026-11",
+    "features": {
+      "tenureMonths": 7.0,
+      "logins30d": 35.0,
+      "usageTrend": -0.027777777777777776,
+      "daysSinceLastLogin": 6.0,
+      "failedPaymentRate": 0.0,
+      "consecutiveFailed": 0.0,
+      "supportTickets90d": 0.0,
+      "isAnnual": 0.0
+    },
+    "score": 0.0341612542073839
+  }
+]
